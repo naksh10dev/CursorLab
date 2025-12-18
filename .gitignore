@@ -1,0 +1,15 @@
+# Ignore raw data
+output.csv
+*.csv
+
+# Ignore large container builds
+*.sif
+Singularity.img
+
+# Ignore system junk
+.DS_Store
+__pycache__/
+*.pyc
+
+# Ignore environment settings
+.env
